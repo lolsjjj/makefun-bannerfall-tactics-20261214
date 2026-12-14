@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bannerfall — 8 Maps, 12 Unit Kinds, 20 Skills, Terrain That Fights Back</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #17110b; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(100vw, calc(100vh * 1.6));
+    height: auto;
+    display: block;
+    box-shadow: 0 12px 48px rgba(0,0,0,.65);
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
